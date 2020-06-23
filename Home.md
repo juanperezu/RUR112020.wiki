@@ -1,5 +1,7 @@
 # Titulo del proyecto
 # Diagrama de pescado
+![](https://github.com/juanperezu/RUR112020/blob/master/diagrama__pescado.jpg)
+
 # Declaración de la situación problema
 El problema (u oportunidad) de “A”
 Es causado por “B”
